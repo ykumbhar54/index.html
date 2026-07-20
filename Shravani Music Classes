@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shravani Music Classes</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f8f8f8;
+    color:#333;
+}
+
+header{
+    background:#8e44ad;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#6c3483;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1200&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-top:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#ff9800;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+ul{
+    margin-left:20px;
+    margin-top:15px;
+}
+
+footer{
+    background:#6c3483;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🎵 Shravani Music Classes 🎵</h1>
+    <p>Learn • Practice • Perform</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h2>Welcome to Shravani Music Classes</h2>
+    <p>Discover the joy of music with expert guidance.</p>
+
+    <a href="#contact" class="btn">Join Now</a>
+</div>
+
+<section id="about">
+
+<div class="card">
+<h2>About Us</h2>
+
+<p>
+Shravani Music Classes is dedicated to teaching music in a friendly,
+creative, and enjoyable environment. We help students of all ages
+develop confidence and musical skills.
+</p>
+
+</div>
+
+</section>
+
+<section id="courses">
+
+<div class="card">
+
+<h2>Our Courses</h2>
+
+<ul>
+<li>🎤 Vocal Music</li>
+<li>🎹 Harmonium</li>
+<li>🎼 Keyboard</li>
+<li>🥁 Tabla Basics</li>
+<li>🎶 Music Theory</li>
+<li>🎵 Bhajans & Classical Music</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="card">
+
+<h2>Contact Us</h2>
+
+<p><strong>📍 Shravani Music Classes</strong></p>
+
+<p>📞 Mobile: +91-XXXXXXXXXX</p>
+
+<p>📧 Email: your-email@example.com</p>
+
+<p>🕒 Monday - Saturday</p>
+
+<p>5:00 PM – 8:00 PM</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shravani Music Classes | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
